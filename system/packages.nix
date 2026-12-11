@@ -24,6 +24,8 @@ in
    inputs.winapps.packages.${system}.winapps-launcher
    freerdp
    virtio-win
+   cryptsetup
+   vimPlugins.markdown-preview-nvim
   ];
 
   programs.steam = {

@@ -4,6 +4,7 @@
   virtualisation = {
     libvirtd = {
       enable = true;
+      onShutdown = "shutdown";
       qemu = {
         swtpm.enable = true;
         vhostUserPackages = [ pkgs.virtiofsd ]; 
@@ -19,4 +20,5 @@
   };
 
   programs.virt-manager.enable = true;
+  environment.sessionVariables.LIBVIRT_DEFAULT_URI = "qemu:///system";
 }

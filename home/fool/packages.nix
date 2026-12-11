@@ -72,5 +72,9 @@
    nsxiv
    obsidian
    slack
+   maim
+   libnotify
+   mangohud
+   rusty-path-of-building
   ];
 }
